@@ -1,0 +1,4 @@
+10.144.48.104   # Member 1 (Master)
+10.144.48.238   # Member 2 (Worker)
+10.144.48.136   # Member 3 (Worker)
+10.144.48.233   # Member 4 (Worker)
